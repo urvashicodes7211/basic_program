@@ -9,7 +9,7 @@ int main(){
         m = n % 10;
         n = n / 10;
         int mul = 1;
-        for(int i=0;i<=c;i++){
+        for(int i=0;i<c;i++){
             mul = mul * 2;
         }
         int sum1 = m * mul;
